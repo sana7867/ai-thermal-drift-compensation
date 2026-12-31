@@ -218,8 +218,6 @@ def show_interface(option):
                     ---
 
                     📍 **Lieu du projet :** *Département de Physique, UFR Sciences et Techniques*  
-                    👨‍🏫 **Encadrant :** Mohammed El Gibari  
-                    📧 **Mail :** [Mohammed.el-gibari@univ-nantes.fr](mailto:Mohammed.el-gibari@univ-nantes.fr)  
                     🏢 **Laboratoire :** *IETR / UFR Sciences et Techniques*  
                     """)
 
